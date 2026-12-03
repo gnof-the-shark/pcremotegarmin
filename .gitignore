@@ -1,0 +1,30 @@
+# Connect IQ build outputs & keys
+bin/
+*.prg
+*.iq
+*.mir
+*.mbc
+*.mcgen
+developer_key
+developer_key.der
+*.der
+
+# Python & PyInstaller build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.venv/
+venv/
+
+# C++ build artifacts (keep source & prebuilt DLL if tracked, ignore intermediates)
+windows_unlock/*.obj
+windows_unlock/*.lib
+windows_unlock/*.exp
+
+# Personal credentials & local companion settings
+pc_companion/unlock_cred.dpapi
+unlock_cred.dpapi
+companion_settings.json
+*.log

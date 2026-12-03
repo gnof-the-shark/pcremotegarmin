@@ -1,0 +1,1505 @@
+<settings>
+    <setting propertyKey="@Properties.serverUrl" title="@Strings.ServerUrlTitle" prompt="@Strings.ServerUrlPrompt"><settingConfig type="url" /></setting>
+    <setting propertyKey="@Properties.wifiUrl" title="@Strings.WifiUrlTitle" prompt="@Strings.WifiUrlPrompt"><settingConfig type="url" /></setting>
+    <setting propertyKey="@Properties.authToken" title="@Strings.AuthTokenTitle" prompt="@Strings.AuthTokenPrompt"><settingConfig type="alphaNumeric" /></setting>
+    <setting propertyKey="@Properties.mode1Enabled" title="@Strings.Mode1EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.mode1Name" title="@Strings.Mode1NameTitle"><settingConfig type="alphaNumeric" maxLength="12" /></setting>
+    <setting propertyKey="@Properties.mode1Color" title="@Strings.Mode1ColorTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.ColorBlue</listEntry>
+            <listEntry value="1">@Strings.ColorTeal</listEntry>
+            <listEntry value="2">@Strings.ColorGreen</listEntry>
+            <listEntry value="3">@Strings.ColorOrange</listEntry>
+            <listEntry value="4">@Strings.ColorRed</listEntry>
+            <listEntry value="5">@Strings.ColorPurple</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b1Enabled" title="@Strings.M1B1EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m1b1Label" title="@Strings.M1B1LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m1b1Icon" title="@Strings.M1B1IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b1Slot" title="@Strings.M1B1SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b2Enabled" title="@Strings.M1B2EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m1b2Label" title="@Strings.M1B2LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m1b2Icon" title="@Strings.M1B2IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b2Slot" title="@Strings.M1B2SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b3Enabled" title="@Strings.M1B3EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m1b3Label" title="@Strings.M1B3LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m1b3Icon" title="@Strings.M1B3IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b3Slot" title="@Strings.M1B3SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b4Enabled" title="@Strings.M1B4EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m1b4Label" title="@Strings.M1B4LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m1b4Icon" title="@Strings.M1B4IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b4Slot" title="@Strings.M1B4SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b5Enabled" title="@Strings.M1B5EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m1b5Label" title="@Strings.M1B5LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m1b5Icon" title="@Strings.M1B5IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m1b5Slot" title="@Strings.M1B5SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.mode2Enabled" title="@Strings.Mode2EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.mode2Name" title="@Strings.Mode2NameTitle"><settingConfig type="alphaNumeric" maxLength="12" /></setting>
+    <setting propertyKey="@Properties.mode2Color" title="@Strings.Mode2ColorTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.ColorBlue</listEntry>
+            <listEntry value="1">@Strings.ColorTeal</listEntry>
+            <listEntry value="2">@Strings.ColorGreen</listEntry>
+            <listEntry value="3">@Strings.ColorOrange</listEntry>
+            <listEntry value="4">@Strings.ColorRed</listEntry>
+            <listEntry value="5">@Strings.ColorPurple</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b1Enabled" title="@Strings.M2B1EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m2b1Label" title="@Strings.M2B1LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m2b1Icon" title="@Strings.M2B1IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b1Slot" title="@Strings.M2B1SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b2Enabled" title="@Strings.M2B2EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m2b2Label" title="@Strings.M2B2LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m2b2Icon" title="@Strings.M2B2IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b2Slot" title="@Strings.M2B2SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b3Enabled" title="@Strings.M2B3EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m2b3Label" title="@Strings.M2B3LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m2b3Icon" title="@Strings.M2B3IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b3Slot" title="@Strings.M2B3SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b4Enabled" title="@Strings.M2B4EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m2b4Label" title="@Strings.M2B4LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m2b4Icon" title="@Strings.M2B4IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b4Slot" title="@Strings.M2B4SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b5Enabled" title="@Strings.M2B5EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m2b5Label" title="@Strings.M2B5LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m2b5Icon" title="@Strings.M2B5IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m2b5Slot" title="@Strings.M2B5SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.mode3Enabled" title="@Strings.Mode3EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.mode3Name" title="@Strings.Mode3NameTitle"><settingConfig type="alphaNumeric" maxLength="12" /></setting>
+    <setting propertyKey="@Properties.mode3Color" title="@Strings.Mode3ColorTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.ColorBlue</listEntry>
+            <listEntry value="1">@Strings.ColorTeal</listEntry>
+            <listEntry value="2">@Strings.ColorGreen</listEntry>
+            <listEntry value="3">@Strings.ColorOrange</listEntry>
+            <listEntry value="4">@Strings.ColorRed</listEntry>
+            <listEntry value="5">@Strings.ColorPurple</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b1Enabled" title="@Strings.M3B1EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m3b1Label" title="@Strings.M3B1LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m3b1Icon" title="@Strings.M3B1IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b1Slot" title="@Strings.M3B1SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b2Enabled" title="@Strings.M3B2EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m3b2Label" title="@Strings.M3B2LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m3b2Icon" title="@Strings.M3B2IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b2Slot" title="@Strings.M3B2SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b3Enabled" title="@Strings.M3B3EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m3b3Label" title="@Strings.M3B3LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m3b3Icon" title="@Strings.M3B3IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b3Slot" title="@Strings.M3B3SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b4Enabled" title="@Strings.M3B4EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m3b4Label" title="@Strings.M3B4LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m3b4Icon" title="@Strings.M3B4IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b4Slot" title="@Strings.M3B4SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b5Enabled" title="@Strings.M3B5EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m3b5Label" title="@Strings.M3B5LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m3b5Icon" title="@Strings.M3B5IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m3b5Slot" title="@Strings.M3B5SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.mode4Enabled" title="@Strings.Mode4EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.mode4Name" title="@Strings.Mode4NameTitle"><settingConfig type="alphaNumeric" maxLength="12" /></setting>
+    <setting propertyKey="@Properties.mode4Color" title="@Strings.Mode4ColorTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.ColorBlue</listEntry>
+            <listEntry value="1">@Strings.ColorTeal</listEntry>
+            <listEntry value="2">@Strings.ColorGreen</listEntry>
+            <listEntry value="3">@Strings.ColorOrange</listEntry>
+            <listEntry value="4">@Strings.ColorRed</listEntry>
+            <listEntry value="5">@Strings.ColorPurple</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b1Enabled" title="@Strings.M4B1EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m4b1Label" title="@Strings.M4B1LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m4b1Icon" title="@Strings.M4B1IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b1Slot" title="@Strings.M4B1SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b2Enabled" title="@Strings.M4B2EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m4b2Label" title="@Strings.M4B2LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m4b2Icon" title="@Strings.M4B2IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b2Slot" title="@Strings.M4B2SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b3Enabled" title="@Strings.M4B3EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m4b3Label" title="@Strings.M4B3LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m4b3Icon" title="@Strings.M4B3IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b3Slot" title="@Strings.M4B3SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b4Enabled" title="@Strings.M4B4EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m4b4Label" title="@Strings.M4B4LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m4b4Icon" title="@Strings.M4B4IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b4Slot" title="@Strings.M4B4SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b5Enabled" title="@Strings.M4B5EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m4b5Label" title="@Strings.M4B5LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m4b5Icon" title="@Strings.M4B5IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m4b5Slot" title="@Strings.M4B5SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.mode5Enabled" title="@Strings.Mode5EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.mode5Name" title="@Strings.Mode5NameTitle"><settingConfig type="alphaNumeric" maxLength="12" /></setting>
+    <setting propertyKey="@Properties.mode5Color" title="@Strings.Mode5ColorTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.ColorBlue</listEntry>
+            <listEntry value="1">@Strings.ColorTeal</listEntry>
+            <listEntry value="2">@Strings.ColorGreen</listEntry>
+            <listEntry value="3">@Strings.ColorOrange</listEntry>
+            <listEntry value="4">@Strings.ColorRed</listEntry>
+            <listEntry value="5">@Strings.ColorPurple</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b1Enabled" title="@Strings.M5B1EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m5b1Label" title="@Strings.M5B1LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m5b1Icon" title="@Strings.M5B1IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b1Slot" title="@Strings.M5B1SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b2Enabled" title="@Strings.M5B2EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m5b2Label" title="@Strings.M5B2LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m5b2Icon" title="@Strings.M5B2IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b2Slot" title="@Strings.M5B2SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b3Enabled" title="@Strings.M5B3EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m5b3Label" title="@Strings.M5B3LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m5b3Icon" title="@Strings.M5B3IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b3Slot" title="@Strings.M5B3SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b4Enabled" title="@Strings.M5B4EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m5b4Label" title="@Strings.M5B4LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m5b4Icon" title="@Strings.M5B4IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b4Slot" title="@Strings.M5B4SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b5Enabled" title="@Strings.M5B5EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m5b5Label" title="@Strings.M5B5LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m5b5Icon" title="@Strings.M5B5IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m5b5Slot" title="@Strings.M5B5SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.mode6Enabled" title="@Strings.Mode6EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.mode6Name" title="@Strings.Mode6NameTitle"><settingConfig type="alphaNumeric" maxLength="12" /></setting>
+    <setting propertyKey="@Properties.mode6Color" title="@Strings.Mode6ColorTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.ColorBlue</listEntry>
+            <listEntry value="1">@Strings.ColorTeal</listEntry>
+            <listEntry value="2">@Strings.ColorGreen</listEntry>
+            <listEntry value="3">@Strings.ColorOrange</listEntry>
+            <listEntry value="4">@Strings.ColorRed</listEntry>
+            <listEntry value="5">@Strings.ColorPurple</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b1Enabled" title="@Strings.M6B1EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m6b1Label" title="@Strings.M6B1LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m6b1Icon" title="@Strings.M6B1IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b1Slot" title="@Strings.M6B1SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b2Enabled" title="@Strings.M6B2EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m6b2Label" title="@Strings.M6B2LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m6b2Icon" title="@Strings.M6B2IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b2Slot" title="@Strings.M6B2SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b3Enabled" title="@Strings.M6B3EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m6b3Label" title="@Strings.M6B3LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m6b3Icon" title="@Strings.M6B3IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b3Slot" title="@Strings.M6B3SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b4Enabled" title="@Strings.M6B4EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m6b4Label" title="@Strings.M6B4LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m6b4Icon" title="@Strings.M6B4IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b4Slot" title="@Strings.M6B4SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b5Enabled" title="@Strings.M6B5EnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.m6b5Label" title="@Strings.M6B5LabelTitle"><settingConfig type="alphaNumeric" maxLength="10" /></setting>
+    <setting propertyKey="@Properties.m6b5Icon" title="@Strings.M6B5IconTitle"><settingConfig type="list">
+            <listEntry value="0">@Strings.IconPlay</listEntry>
+            <listEntry value="1">@Strings.IconVolUp</listEntry>
+            <listEntry value="2">@Strings.IconVolDown</listEntry>
+            <listEntry value="3">@Strings.IconMute</listEntry>
+            <listEntry value="4">@Strings.IconNext</listEntry>
+            <listEntry value="5">@Strings.IconPrev</listEntry>
+            <listEntry value="6">@Strings.IconLock</listEntry>
+            <listEntry value="7">@Strings.IconCamera</listEntry>
+            <listEntry value="8">@Strings.IconMic</listEntry>
+            <listEntry value="9">@Strings.IconBolt</listEntry>
+            <listEntry value="10">@Strings.IconScreen</listEntry>
+            <listEntry value="11">@Strings.IconPower</listEntry>
+        </settingConfig></setting>
+    <setting propertyKey="@Properties.m6b5Slot" title="@Strings.M6B5SlotTitle"><settingConfig type="list">
+            <listEntry value="1">@Strings.Slot1</listEntry>
+            <listEntry value="2">@Strings.Slot2</listEntry>
+            <listEntry value="3">@Strings.Slot3</listEntry>
+            <listEntry value="4">@Strings.Slot4</listEntry>
+            <listEntry value="5">@Strings.Slot5</listEntry>
+            <listEntry value="6">@Strings.Slot6</listEntry>
+            <listEntry value="7">@Strings.Slot7</listEntry>
+            <listEntry value="8">@Strings.Slot8</listEntry>
+            <listEntry value="9">@Strings.Slot9</listEntry>
+            <listEntry value="10">@Strings.Slot10</listEntry>
+            <listEntry value="11">@Strings.Slot11</listEntry>
+            <listEntry value="12">@Strings.Slot12</listEntry>
+            <listEntry value="13">@Strings.Slot13</listEntry>
+            <listEntry value="14">@Strings.Slot14</listEntry>
+            <listEntry value="15">@Strings.Slot15</listEntry>
+            <listEntry value="16">@Strings.Slot16</listEntry>
+            <listEntry value="17">@Strings.Slot17</listEntry>
+            <listEntry value="18">@Strings.Slot18</listEntry>
+            <listEntry value="19">@Strings.Slot19</listEntry>
+            <listEntry value="20">@Strings.Slot20</listEntry>
+            <listEntry value="21">@Strings.Slot21</listEntry>
+            <listEntry value="22">@Strings.Slot22</listEntry>
+            <listEntry value="23">@Strings.Slot23</listEntry>
+            <listEntry value="24">@Strings.Slot24</listEntry>
+            <listEntry value="25">@Strings.Slot25</listEntry>
+            <listEntry value="26">@Strings.Slot26</listEntry>
+            <listEntry value="27">@Strings.Slot27</listEntry>
+            <listEntry value="28">@Strings.Slot28</listEntry>
+            <listEntry value="29">@Strings.Slot29</listEntry>
+            <listEntry value="30">@Strings.Slot30</listEntry>
+        </settingConfig></setting>
+</settings>

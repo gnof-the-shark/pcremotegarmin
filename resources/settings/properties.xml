@@ -1,0 +1,143 @@
+<properties>
+    <property id="serverUrl" type="string">http://192.168.1.100:8765</property>
+    <property id="wifiUrl" type="string"></property>
+    <property id="authToken" type="string"></property>
+    <property id="mode1Enabled" type="boolean">true</property>
+    <property id="mode1Name" type="string">CODAGE</property>
+    <property id="mode1Color" type="number">0</property>
+    <property id="m1b1Enabled" type="boolean">true</property>
+    <property id="m1b1Label" type="string">Enter</property>
+    <property id="m1b1Icon" type="number">4</property>
+    <property id="m1b1Slot" type="number">1</property>
+    <property id="m1b2Enabled" type="boolean">true</property>
+    <property id="m1b2Label" type="string">Coller</property>
+    <property id="m1b2Icon" type="number">9</property>
+    <property id="m1b2Slot" type="number">2</property>
+    <property id="m1b3Enabled" type="boolean">true</property>
+    <property id="m1b3Label" type="string">Gemini</property>
+    <property id="m1b3Icon" type="number">10</property>
+    <property id="m1b3Slot" type="number">3</property>
+    <property id="m1b4Enabled" type="boolean">true</property>
+    <property id="m1b4Label" type="string">CMD</property>
+    <property id="m1b4Icon" type="number">9</property>
+    <property id="m1b4Slot" type="number">4</property>
+    <property id="m1b5Enabled" type="boolean">true</property>
+    <property id="m1b5Label" type="string">Chrome</property>
+    <property id="m1b5Icon" type="number">10</property>
+    <property id="m1b5Slot" type="number">5</property>
+    <property id="mode2Enabled" type="boolean">true</property>
+    <property id="mode2Name" type="string">MUSIQUE</property>
+    <property id="mode2Color" type="number">5</property>
+    <property id="m2b1Enabled" type="boolean">true</property>
+    <property id="m2b1Label" type="string">Live 12</property>
+    <property id="m2b1Icon" type="number">10</property>
+    <property id="m2b1Slot" type="number">6</property>
+    <property id="m2b2Enabled" type="boolean">true</property>
+    <property id="m2b2Label" type="string">Play</property>
+    <property id="m2b2Icon" type="number">0</property>
+    <property id="m2b2Slot" type="number">7</property>
+    <property id="m2b3Enabled" type="boolean">true</property>
+    <property id="m2b3Label" type="string">Vol +</property>
+    <property id="m2b3Icon" type="number">1</property>
+    <property id="m2b3Slot" type="number">8</property>
+    <property id="m2b4Enabled" type="boolean">true</property>
+    <property id="m2b4Label" type="string">Vol -</property>
+    <property id="m2b4Icon" type="number">2</property>
+    <property id="m2b4Slot" type="number">9</property>
+    <property id="m2b5Enabled" type="boolean">true</property>
+    <property id="m2b5Label" type="string">Mute</property>
+    <property id="m2b5Icon" type="number">3</property>
+    <property id="m2b5Slot" type="number">10</property>
+    <property id="mode3Enabled" type="boolean">true</property>
+    <property id="mode3Name" type="string">SPY</property>
+    <property id="mode3Color" type="number">2</property>
+    <property id="m3b1Enabled" type="boolean">true</property>
+    <property id="m3b1Label" type="string">Menu</property>
+    <property id="m3b1Icon" type="number">10</property>
+    <property id="m3b1Slot" type="number">11</property>
+    <property id="m3b2Enabled" type="boolean">true</property>
+    <property id="m3b2Label" type="string">Msg</property>
+    <property id="m3b2Icon" type="number">9</property>
+    <property id="m3b2Slot" type="number">12</property>
+    <property id="m3b3Enabled" type="boolean">true</property>
+    <property id="m3b3Label" type="string">PIN</property>
+    <property id="m3b3Icon" type="number">7</property>
+    <property id="m3b3Slot" type="number">13</property>
+    <property id="m3b4Enabled" type="boolean">true</property>
+    <property id="m3b4Label" type="string">Capture</property>
+    <property id="m3b4Icon" type="number">7</property>
+    <property id="m3b4Slot" type="number">14</property>
+    <property id="m3b5Enabled" type="boolean">true</property>
+    <property id="m3b5Label" type="string">Lock</property>
+    <property id="m3b5Icon" type="number">6</property>
+    <property id="m3b5Slot" type="number">15</property>
+    <property id="mode4Enabled" type="boolean">false</property>
+    <property id="mode4Name" type="string">MODE 4</property>
+    <property id="mode4Color" type="number">3</property>
+    <property id="m4b1Enabled" type="boolean">true</property>
+    <property id="m4b1Label" type="string">Btn 1</property>
+    <property id="m4b1Icon" type="number">9</property>
+    <property id="m4b1Slot" type="number">16</property>
+    <property id="m4b2Enabled" type="boolean">true</property>
+    <property id="m4b2Label" type="string">Btn 2</property>
+    <property id="m4b2Icon" type="number">9</property>
+    <property id="m4b2Slot" type="number">17</property>
+    <property id="m4b3Enabled" type="boolean">true</property>
+    <property id="m4b3Label" type="string">Btn 3</property>
+    <property id="m4b3Icon" type="number">9</property>
+    <property id="m4b3Slot" type="number">18</property>
+    <property id="m4b4Enabled" type="boolean">true</property>
+    <property id="m4b4Label" type="string">Btn 4</property>
+    <property id="m4b4Icon" type="number">9</property>
+    <property id="m4b4Slot" type="number">19</property>
+    <property id="m4b5Enabled" type="boolean">true</property>
+    <property id="m4b5Label" type="string">Btn 5</property>
+    <property id="m4b5Icon" type="number">9</property>
+    <property id="m4b5Slot" type="number">20</property>
+    <property id="mode5Enabled" type="boolean">false</property>
+    <property id="mode5Name" type="string">MODE 5</property>
+    <property id="mode5Color" type="number">1</property>
+    <property id="m5b1Enabled" type="boolean">true</property>
+    <property id="m5b1Label" type="string">Btn 1</property>
+    <property id="m5b1Icon" type="number">9</property>
+    <property id="m5b1Slot" type="number">21</property>
+    <property id="m5b2Enabled" type="boolean">true</property>
+    <property id="m5b2Label" type="string">Btn 2</property>
+    <property id="m5b2Icon" type="number">9</property>
+    <property id="m5b2Slot" type="number">22</property>
+    <property id="m5b3Enabled" type="boolean">true</property>
+    <property id="m5b3Label" type="string">Btn 3</property>
+    <property id="m5b3Icon" type="number">9</property>
+    <property id="m5b3Slot" type="number">23</property>
+    <property id="m5b4Enabled" type="boolean">true</property>
+    <property id="m5b4Label" type="string">Btn 4</property>
+    <property id="m5b4Icon" type="number">9</property>
+    <property id="m5b4Slot" type="number">24</property>
+    <property id="m5b5Enabled" type="boolean">true</property>
+    <property id="m5b5Label" type="string">Btn 5</property>
+    <property id="m5b5Icon" type="number">9</property>
+    <property id="m5b5Slot" type="number">25</property>
+    <property id="mode6Enabled" type="boolean">false</property>
+    <property id="mode6Name" type="string">MODE 6</property>
+    <property id="mode6Color" type="number">4</property>
+    <property id="m6b1Enabled" type="boolean">true</property>
+    <property id="m6b1Label" type="string">Btn 1</property>
+    <property id="m6b1Icon" type="number">9</property>
+    <property id="m6b1Slot" type="number">26</property>
+    <property id="m6b2Enabled" type="boolean">true</property>
+    <property id="m6b2Label" type="string">Btn 2</property>
+    <property id="m6b2Icon" type="number">9</property>
+    <property id="m6b2Slot" type="number">27</property>
+    <property id="m6b3Enabled" type="boolean">true</property>
+    <property id="m6b3Label" type="string">Btn 3</property>
+    <property id="m6b3Icon" type="number">9</property>
+    <property id="m6b3Slot" type="number">28</property>
+    <property id="m6b4Enabled" type="boolean">true</property>
+    <property id="m6b4Label" type="string">Btn 4</property>
+    <property id="m6b4Icon" type="number">9</property>
+    <property id="m6b4Slot" type="number">29</property>
+    <property id="m6b5Enabled" type="boolean">true</property>
+    <property id="m6b5Label" type="string">Btn 5</property>
+    <property id="m6b5Icon" type="number">9</property>
+    <property id="m6b5Slot" type="number">30</property>
+</properties>

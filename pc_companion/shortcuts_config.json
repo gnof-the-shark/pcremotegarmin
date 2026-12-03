@@ -1,0 +1,152 @@
+{
+  "1": {
+    "name": "Enter",
+    "type": "hotkey",
+    "value": "enter"
+  },
+  "2": {
+    "name": "Coller",
+    "type": "hotkey",
+    "value": "ctrl+v"
+  },
+  "3": {
+    "name": "Ouvrir Gemini",
+    "type": "open_app",
+    "value": "https://gemini.google.com"
+  },
+  "4": {
+    "name": "Ouvrir CMD",
+    "type": "open_app",
+    "value": "cmd.exe"
+  },
+  "5": {
+    "name": "Ouvrir Chrome",
+    "type": "open_app",
+    "value": "chrome"
+  },
+  "6": {
+    "name": "Play / Pause",
+    "type": "hotkey",
+    "value": "media_play_pause"
+  },
+  "7": {
+    "name": "Play (Space)",
+    "type": "hotkey",
+    "value": "space"
+  },
+  "8": {
+    "name": "Volume +",
+    "type": "hotkey",
+    "value": "volume_up"
+  },
+  "9": {
+    "name": "Volume -",
+    "type": "hotkey",
+    "value": "volume_down"
+  },
+  "10": {
+    "name": "Muet",
+    "type": "hotkey",
+    "value": "volume_mute"
+  },
+  "11": {
+    "name": "Menu (Alt+Space)",
+    "type": "hotkey",
+    "value": "alt+space"
+  },
+  "12": {
+    "name": "Message montre",
+    "type": "type_text",
+    "value": "Envoyé depuis ma montre Garmin !"
+  },
+  "13": {
+    "name": "Bureau (Win+D)",
+    "type": "hotkey",
+    "value": "win+d"
+  },
+  "14": {
+    "name": "Capture écran",
+    "type": "hotkey",
+    "value": "capture_screen"
+  },
+  "15": {
+    "name": "Verrouiller PC",
+    "type": "hotkey",
+    "value": "lock_screen"
+  },
+  "16": {
+    "name": "Raccourci 16",
+    "type": "hotkey",
+    "value": ""
+  },
+  "17": {
+    "name": "Raccourci 17",
+    "type": "hotkey",
+    "value": ""
+  },
+  "18": {
+    "name": "Raccourci 18",
+    "type": "hotkey",
+    "value": ""
+  },
+  "19": {
+    "name": "Raccourci 19",
+    "type": "hotkey",
+    "value": ""
+  },
+  "20": {
+    "name": "Raccourci 20",
+    "type": "hotkey",
+    "value": ""
+  },
+  "21": {
+    "name": "Raccourci 21",
+    "type": "hotkey",
+    "value": ""
+  },
+  "22": {
+    "name": "Raccourci 22",
+    "type": "hotkey",
+    "value": ""
+  },
+  "23": {
+    "name": "Raccourci 23",
+    "type": "hotkey",
+    "value": ""
+  },
+  "24": {
+    "name": "Raccourci 24",
+    "type": "hotkey",
+    "value": ""
+  },
+  "25": {
+    "name": "Raccourci 25",
+    "type": "hotkey",
+    "value": ""
+  },
+  "26": {
+    "name": "Raccourci 26",
+    "type": "hotkey",
+    "value": ""
+  },
+  "27": {
+    "name": "Raccourci 27",
+    "type": "hotkey",
+    "value": ""
+  },
+  "28": {
+    "name": "Raccourci 28",
+    "type": "hotkey",
+    "value": ""
+  },
+  "29": {
+    "name": "Raccourci 29",
+    "type": "hotkey",
+    "value": ""
+  },
+  "30": {
+    "name": "Raccourci 30",
+    "type": "hotkey",
+    "value": ""
+  }
+}
