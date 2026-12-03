@@ -192,4 +192,6 @@
     <string id="ColorOrange">Orange</string>
     <string id="ColorRed">Rouge</string>
     <string id="ColorPurple">Violet</string>
+    <string id="TuyaModeEnabledTitle">Mode Lampe RGB (Tuya Smart)</string>
+    <string id="ThermoModeEnabledTitle">Mode Thermopompe (Google Home)</string>
 </strings>

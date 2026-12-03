@@ -1502,4 +1502,6 @@
             <listEntry value="29">@Strings.Slot29</listEntry>
             <listEntry value="30">@Strings.Slot30</listEntry>
         </settingConfig></setting>
+    <setting propertyKey="@Properties.tuyaModeEnabled" title="@Strings.TuyaModeEnabledTitle"><settingConfig type="boolean" /></setting>
+    <setting propertyKey="@Properties.thermoModeEnabled" title="@Strings.ThermoModeEnabledTitle"><settingConfig type="boolean" /></setting>
 </settings>

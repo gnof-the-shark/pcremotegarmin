@@ -18,6 +18,9 @@ module SettingsMenu {
             menu.addItem(new WatchUi.MenuItem("Mode " + mStr + ": " + mName, sub, m, null));
         }
 
+        menu.addItem(new WatchUi.ToggleMenuItem("Mode Lampe RGB", "Tuya Smart", :tuyaModeEnabled, readBool("tuyaModeEnabled", true), null));
+        menu.addItem(new WatchUi.ToggleMenuItem("Mode Thermopompe", "Google Home", :thermoModeEnabled, readBool("thermoModeEnabled", true), null));
+
         WatchUi.pushView(menu, new MainSettingsDelegate(), WatchUi.SLIDE_LEFT);
     }
 
@@ -151,6 +154,10 @@ class MainSettingsDelegate extends WatchUi.Menu2InputDelegate {
             SettingsMenu.openTextEdit("wifiUrl", SettingsMenu.readStr("wifiUrl", ""), item);
         } else if (id == :authToken) {
             SettingsMenu.openTextEdit("authToken", SettingsMenu.readStr("authToken", ""), item);
+        } else if (id == :tuyaModeEnabled && item instanceof WatchUi.ToggleMenuItem) {
+            Application.Properties.setValue("tuyaModeEnabled", (item as WatchUi.ToggleMenuItem).isEnabled());
+        } else if (id == :thermoModeEnabled && item instanceof WatchUi.ToggleMenuItem) {
+            Application.Properties.setValue("thermoModeEnabled", (item as WatchUi.ToggleMenuItem).isEnabled());
         } else if (id instanceof Number) {
             SettingsMenu.openModeSettings(id as Number);
         }

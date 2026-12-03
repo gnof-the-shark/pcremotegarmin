@@ -25,6 +25,13 @@ windows_unlock/*.exp
 
 # Personal credentials & local companion settings
 pc_companion/unlock_cred.dpapi
+pc_companion/tuya_session.json
+pc_companion/google_home_config.json
+pc_companion/google_assistant_token.json
+pc_companion/cloudflared.exe
 unlock_cred.dpapi
+tuya_session.json
+google_home_config.json
+google_assistant_token.json
 companion_settings.json
 *.log

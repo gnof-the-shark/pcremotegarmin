@@ -140,4 +140,6 @@
     <property id="m6b5Label" type="string">Btn 5</property>
     <property id="m6b5Icon" type="number">9</property>
     <property id="m6b5Slot" type="number">30</property>
+    <property id="tuyaModeEnabled" type="boolean">true</property>
+    <property id="thermoModeEnabled" type="boolean">true</property>
 </properties>

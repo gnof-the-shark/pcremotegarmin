@@ -94,14 +94,21 @@ class ModeSelectView extends WatchUi.View {
             var name = readStringProp("mode" + n + "Name", def[:name] as String);
             var colIdx = readNumberProp("mode" + n + "Color", def[:color] as Number);
             updated.add({
+                :kind => :remote,
                 :modeNum => i + 1,
                 :name => name,
                 :color => mapColor(colIdx),
                 :dimColor => mapDimColor(colIdx)
             });
         }
+        if (readBoolProp("tuyaModeEnabled", true)) {
+            updated.add({ :kind => :lamp, :modeNum => 0, :name => "LAMPE RGB", :color => 0xFACC15, :dimColor => 0x713F12 });
+        }
+        if (readBoolProp("thermoModeEnabled", true)) {
+            updated.add({ :kind => :thermo, :modeNum => 0, :name => "THERMOPOMPE", :color => 0x06B6D4, :dimColor => 0x164E63 });
+        }
         if (updated.size() == 0) {
-            updated.add({ :modeNum => 1, :name => "CODAGE", :color => mapColor(0), :dimColor => mapDimColor(0) });
+            updated.add({ :kind => :remote, :modeNum => 1, :name => "CODAGE", :color => mapColor(0), :dimColor => mapDimColor(0) });
         }
         _modes = updated;
         if (_modeIdx >= _modes.size()) {
@@ -153,7 +160,19 @@ class ModeSelectView extends WatchUi.View {
         }
         WatchUi.requestUpdate();
 
-        var modeNum = (_modes[_modeIdx] as Dictionary)[:modeNum] as Number;
+        var mode = _modes[_modeIdx] as Dictionary;
+        var kind = mode[:kind] as Symbol;
+        if (kind == :lamp) {
+            var lv = new LampControlView();
+            WatchUi.pushView(lv, new LampControlDelegate(lv), WatchUi.SLIDE_UP);
+            return;
+        }
+        if (kind == :thermo) {
+            var tv = new ThermoControlView();
+            WatchUi.pushView(tv, new ThermoControlDelegate(tv), WatchUi.SLIDE_UP);
+            return;
+        }
+        var modeNum = mode[:modeNum] as Number;
         var remoteView = new PCRemoteView(modeNum);
         WatchUi.pushView(remoteView, new PCRemoteDelegate(remoteView), WatchUi.SLIDE_UP);
     }

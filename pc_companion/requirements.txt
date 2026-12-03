@@ -1,3 +1,8 @@
 pyautogui>=0.9.54
 Pillow>=10.0.0
 pyinstaller>=6.0.0
+pystray>=0.19.5
+tuya-device-sharing-sdk>=0.2.15
+qrcode>=7.4
+gassist-text>=0.1.0
+google-auth-oauthlib>=1.2.0
